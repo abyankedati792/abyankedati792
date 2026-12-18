@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Abyan Kedati</h1>
+<h1 align="center">Abyan Kedati</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=A+passionate+programmer+%26+developer;From+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Always+learning+something+new" alt="Typing SVG" />
