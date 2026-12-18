@@ -15,7 +15,7 @@
 
 ### 📫 Contact
 
-- 📧 Email: **emailkamu@gmail.com**
+- 📧 Email: **abyankedati792@gmail.com**
 - 📞 Business: [085854436539](https://wa.me/6285854436539)
 
 ### Connect with me:
